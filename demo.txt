@@ -1,6 +1,0 @@
-hii rubii
-<<<<<<< HEAD
-gi
-=======
-gud morning
->>>>>>> 2050d5ade0cec6358e546a873bf20263c9e4efb9
